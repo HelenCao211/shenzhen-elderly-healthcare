@@ -1,0 +1,7 @@
+# Ignore raw data
+data/raw/
+
+# RStudio files
+.Rhistory
+.RData
+.Rproj.user/
