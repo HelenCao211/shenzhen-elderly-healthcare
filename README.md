@@ -1,4 +1,4 @@
-#Healthcare Access for the Elderly in Shenzhen, China
+# Healthcare Access for the Elderly in Shenzhen, China
 
 This project examines spatial and demographic disparities in healthcare access  
 for elderly populations across Shenzhen, China, using district-level demographic, 
@@ -12,7 +12,7 @@ It generates:
 , interactive figures (plotly)
 , an interactive map (leaflet)
 
-##Data
+## Data
 This project uses four types of input data:
 , geojson for Shenzhen area 
 , geojson for Shenzhen city
@@ -40,13 +40,13 @@ The analysis expects an Excel file with the columns below (`data/raw/shenzhenDat
 , Interactive Spearman correlation scatter plots
 , Interactive Leaflet maps with hover tooltips and legends
 
-##Result
+## Result
 We generated tables, static and interactive figures, and an interactive map of our final data.
 Using Spearman correlation, the tables and figures can identify trends in 
 health access for seniors across the districts of Shenzhen, and the interactive map 
 likewise recognizes such biases in hospital distributions.
 
-##Skills Demonstrated
+## Skills Demonstrated
 , data collection and cleaning
 , R code programming
 , statistical analysis (Spearman)
